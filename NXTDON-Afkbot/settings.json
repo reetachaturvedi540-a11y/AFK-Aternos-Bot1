@@ -6,7 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip":Cherrymc-3oNW.aternos.me",
+    "ip":Cherrymc-3oNW.aternos.me
+    
     "port": 39132
     "version": "",
     "try-creative": false
